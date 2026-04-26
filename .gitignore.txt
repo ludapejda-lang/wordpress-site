@@ -1,0 +1,37 @@
+
+    # WordPress specific files to ignore
+    wp-config.php
+    .htaccess
+    
+    # User-uploaded content
+    wp-content/uploads/
+    
+    # Cache files and directories
+    wp-content/cache/
+    wp-content/upgrade/
+    wp-content/languages/
+    
+    # Plugins and Themes (handle with care!)
+    # Uncomment if you manage these separately, e.g., via Composer or don't want them in Git
+    # wp-content/plugins/
+    # wp-content/themes/
+    
+    # If you have custom plugins/themes, you might ignore all but your custom ones:
+    # wp-content/plugins/*
+    # !wp-content/plugins/your-custom-plugin/
+    # wp-content/themes/*
+    # !wp-content/themes/your-custom-theme/
+    
+    # Logs and database backups
+    *.log
+    *.sql
+    
+    # IDE and OS files
+    .DS_Store
+    .env
+    .vscode/
+    
+    # Vendor directories (if using Composer for dependencies)
+    vendor/
+    node_modules/
+    
